@@ -43,7 +43,7 @@ AI/ML and GenAI internships where I can work on real data and ship features that
 
 ## 📫 Connect
 
-- LinkedIn: [nand-kasar-902286311](https://www.linkedin.com/in/nand-kasar-902286311)
+- LinkedIn: [nand-kasar-902286311](https://www.linkedin.com/in/nand-kumarr-kasar-902286311)
 - Portfolio: [portfolio-three-sepia-8w5dvyqiem.vercel.app](https://portfolio-three-sepia-8w5dvyqiem.vercel.app/)
 - LeetCode: [Nand_kasar](https://leetcode.com/u/Nand_kasar/)
 - X: [@Nik_Coding10](https://x.com/Nik_Coding10)
